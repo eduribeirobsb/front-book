@@ -30,7 +30,7 @@ function Pesquisa() {
             </tr>
             <tr><td>{livro.titulo}</td>
             <td>{livro.autor}</td>
-            </tr>                         
+            </tr>
                 
         </table>
          ))}
