@@ -1,0 +1,14 @@
+.input {
+    order: 1;
+    margin-left: 20px;
+    background: transparent;
+    border: 1px solid #B4A9A9;
+    border-radius: 8px;
+    color: #707070;
+    font-size: 16px;   
+    
+    &::placeholder {
+        padding: 10px;
+        color: #B4A9A9;
+    }   
+}
