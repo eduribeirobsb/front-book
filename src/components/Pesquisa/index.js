@@ -1,9 +1,19 @@
 import "./style.css";
-import { useState } from "react";
-import { livros } from "./dadosPesquisa";
+import { useEffect, useState } from "react";
+import { getLivros } from "../../services/livro";
 
 function Pesquisa() {
   const [livroPesquisado, setLivroPesquisado] = useState([]);
+  const [livros, setLivros] = useState([]);
+
+  useEffect(() => {
+   fetchLivros();
+  }, []);
+
+  async function fetchLivros() {
+    const livrosAPI = await getLivros()
+    setLivros(livrosAPI);
+  }
 
   return (
     <div className="pesquisa">
